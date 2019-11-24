@@ -17,5 +17,6 @@
 ## Storage
 * up to 2 PB or 500 TB
 * Types: blob queue table file
+* Replication options (local to global)
 * Tiers: hot cool arch
 * Managed (vm) or unmanaged
