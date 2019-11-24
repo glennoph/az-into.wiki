@@ -22,7 +22,7 @@ az vm delete
 # json 
 * templating 
 
-# Uses/why
+## Uses/why
 * automation
 * commit scripts to git
 * scripts are doc
@@ -32,3 +32,7 @@ az vm delete
 * Install Module Az w/update and version upgrade:
 
 `Install-Module -Name Az -AllowClobber -Force`
+
+# Assignment - todo
+1. install powershell core - `https://github.com/PowerShell/PowerShell/releases`  v6.2
+2. install az module - `Install-Module -Name Az -AllowClobber -Force`
