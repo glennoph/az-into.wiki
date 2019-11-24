@@ -30,4 +30,5 @@ az vm delete
 # powershell core & az
 * pwsh core is cross platform
 * Module Az
+
 `Install-Module -Name Az -AllowClobber -Force`
