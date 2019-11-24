@@ -27,3 +27,12 @@
 * mysql
 * postgressql
 * sql data warehouse
+## uServices
+* azure functions - 
+* azure logic app - 
+* service fabric
+## Network
+* vnet
+* load bal
+* az traffic manager
+* app gateway
