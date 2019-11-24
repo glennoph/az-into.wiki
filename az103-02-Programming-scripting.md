@@ -26,3 +26,8 @@ az vm delete
 * automation
 * commit scripts to git
 * scripts are doc
+
+# powershell core & az
+* pwsh core is cross platform
+* Module Az
+`Install-Module -Name Az -AllowClobber -Force`
