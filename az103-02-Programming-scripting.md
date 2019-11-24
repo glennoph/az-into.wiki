@@ -36,3 +36,4 @@ az vm delete
 # Assignment - todo
 1. install powershell core - `https://github.com/PowerShell/PowerShell/releases`  v6.2
 2. install az module - `Install-Module -Name Az -AllowClobber -Force`
+3. connect to az account - `Connect-AzAccount`  & use browser 
