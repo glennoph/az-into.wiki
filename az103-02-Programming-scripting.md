@@ -1,10 +1,10 @@
 # Azure Portal
 * gui - https://portal.azure.com
-
-# Powershell core
-# Bash/cli
+# Scripting
 * azure cloud shell for pwsh or bash
 * need to know both pwsh & bash
+## Powershell core
+## Bash/cli
 # json 
 * templating 
 
