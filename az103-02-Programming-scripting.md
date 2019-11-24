@@ -1,7 +1,8 @@
 # Azure Portal
-* gui
-# Powershell core
+* gui - https://portal.azure.com
 
+# Powershell core
+* azure cloud shell for pwsh or bash
 # Bash/cli
 
 # json 
