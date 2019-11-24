@@ -7,4 +7,4 @@
 * replication
 * access tier cool (access delay), hot (immed avail)
 * security access (ssl)
-* Virtual Networks: all (publicly access), selected networks (spec vnet, secure)
+* **Virtual Networks**: all (publicly access), selected networks (spec vnet, secure)
