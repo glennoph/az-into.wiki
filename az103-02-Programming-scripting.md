@@ -4,8 +4,15 @@
 * azure cloud shell for pwsh or bash
 * need to know both pwsh & bash
 ## Powershell core
+[azure powershell ref](https://docs.microsoft.com/en-us/powershell/azure/)
+### pwsh naming pattern for vm
+```
+Get-AzVM
+New-AzVM
+Remove-AzVM
+```
 ## Bash/cli
-[azure cli reference](https://docs.microsoft.com/en-us/cli/azure/?view=azure-cli-latest)
+[azure cli reference](https://docs.microsoft.com/en-us/cli/azure/)
 ### cli naming pattern for vm
 ```
 az vm list
