@@ -5,6 +5,12 @@
 * need to know both pwsh & bash
 ## Powershell core
 ## Bash/cli
+[azure cli reference](https://docs.microsoft.com/en-us/cli/azure/?view=azure-cli-latest)
+```
+az vm list
+az vm create
+az vm delete
+```
 # json 
 * templating 
 
