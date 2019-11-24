@@ -2,8 +2,8 @@
 * gui - https://portal.azure.com
 
 # Powershell core
-* azure cloud shell for pwsh or bash
 # Bash/cli
+* azure cloud shell for pwsh or bash
 * need to know both pwsh & bash
 # json 
 * templating 
