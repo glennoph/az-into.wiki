@@ -6,6 +6,7 @@
 ## Powershell core
 ## Bash/cli
 [azure cli reference](https://docs.microsoft.com/en-us/cli/azure/?view=azure-cli-latest)
+### cli naming pattern for vm
 ```
 az vm list
 az vm create
