@@ -12,6 +12,10 @@
 * win/linux
 * managaged servers, no remote access
 * .net .netCore java ruby node php python
+* ci/cd w/github
 * integ w/ visual studio
-
 ## Storage
+* up to 2 PB or 500 TB
+* Types: blob queue table file
+* Tiers: hot cool arch
+* Managed (vm) or unmanaged
