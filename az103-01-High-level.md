@@ -20,3 +20,10 @@
 * Replication options (local to global)
 * Tiers: hot cool arch
 * Managed (vm) or unmanaged
+### Data 
+* sql
+* cosmos db
+* backup
+* mysql
+* postgressql
+* sql data warehouse
