@@ -26,5 +26,6 @@ specify subscription, resource group
 ### cdn endpoint
 * can link storage account to endpoint
 * can have multiple endpoints
+* endpoint is not tied to a specific location
 endpoint is public url that points to origin location (hostname)
 
