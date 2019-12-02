@@ -41,3 +41,6 @@ New-AzVM -ResourceGroupName nameforrg -Name namevm -Location Centralus
          -VirtualNetworkName vmname -SubnetName default -SecurtityGroupName newnsg
          -PublicIpAddressName myipaddr -OpenPorts "80,443,3389"
 ```
+system will prompt for: 
+* username
+* pw
