@@ -53,3 +53,5 @@ defaults: small system, windows
 # Lab
 
 https://handsonlabs.microsoft.com/handsonlabs/SelfPacedLabs#keywords=Virtual%20Machine&page=1&sort=Newest
+
+* Azure Virtual Machine and Compute
