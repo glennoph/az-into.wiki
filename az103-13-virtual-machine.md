@@ -44,3 +44,4 @@ New-AzVM -ResourceGroupName nameforrg -Name namevm -Location Centralus
 system will prompt for: 
 * username
 * pw
+defaults: small system, windows 
