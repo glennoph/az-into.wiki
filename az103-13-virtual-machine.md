@@ -45,3 +45,11 @@ system will prompt for:
 * username
 * pw
 defaults: small system, windows 
+
+# start/stop vm in powershell
+* start: `Start-AzVM -ResourceGroupName namerg -Name namevm` 
+* stop:  `Stop-AzVM -ResourceGroupName namerg -Name namevm`
+
+# Lab
+
+https://handsonlabs.microsoft.com/handsonlabs/SelfPacedLabs#keywords=Virtual%20Machine&page=1&sort=Newest
