@@ -1,0 +1,43 @@
+# create vm
+* Windows server or linux
+* subscription & resource group
+* region
+* image (os)
+* size small/medium/... premium disk vcpu#
+* username/pw/confirm
+* inbound ports rdp
+* additional disk (option)
+* network 
+* ports rdp,http,https
+* diagnostics
+* shutdown
+* backups
+* tagging (costs)
+## connect to vm
+* click on connect link (rdp, ssh for linux)
+## vm availability
+* fault domains 
+* update domains (sched os updates)
+* availability zones (by region) - different buildings
+* not load balancing
+## vm monitoring
+* diagnostic settings (cpu,disk,memory,network)
+* metrics (graphical)
+## vm scale set (vmss)
+* vmss name
+* os image
+* subscription/location
+* instances
+* autoscale (min/max vm) - applicaton.gateway/loadbalancer
+
+# create vm via powershell
+* new az rg 
+
+`New-AzResourceGroup -Name nameforrg -Location Centralus`
+* new az vm
+
+```
+New-AzVM -ResourceGroupName nameforrg -Name namevm -Location Centralus 
+         -VirtualNetworkName vmname -SubnetName default -SecurtityGroupName newnsg
+         -PublicIpAddressName myipaddr -OpenPorts "80,443,3389"
+```
